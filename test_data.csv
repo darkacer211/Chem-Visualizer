@@ -1,0 +1,11 @@
+Name,Type,Flowrate,Pressure,Temperature
+Pump-001,Pump,120.5,15.2,45.6
+Pump-002,Pump,115.0,14.8,44.2
+Valve-101,Valve,0,5.5,22.1
+Valve-102,Valve,0,6.2,23.5
+Reactor-Main,Reactor,500.0,45.0,180.0
+Exchanger-A,Heat Exchanger,200.0,12.0,85.5
+Tank-Storage,Tank,0,1.2,15.0
+Pump-003,Pump,122.1,15.5,46.0
+Valve-103,Valve,0,5.8,22.5
+Reactor-Aux,Reactor,300.0,30.0,150.0

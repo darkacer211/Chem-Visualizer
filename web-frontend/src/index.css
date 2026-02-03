@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Light Mode (Default) - Cream/Pastel */
+  --color-bg: #F9F8F3;
+  --color-card: #FFFFFF;
+  --color-text: #4A4A4A;
+  --color-accent: #7FB3D5;
+  /* Muted Blue */
+  --color-secondary: #E0E0E0;
+  --color-success: #C1E1C1;
+  /* Sage */
+  --color-warning: #FAD7A0;
+  /* Pastel Orange */
+  --color-danger: #E6B0AA;
+  /* Pastel Red */
+  --color-sidebar: #F2F0EB;
+
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.04);
+  --shadow-soft-lg: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+.dark {
+  /* Dark Mode - Industrial Neon */
+  --color-bg: #121212;
+  --color-card: #1e1e1e;
+  --color-text: #ffffff;
+  --color-accent: #00e5ff;
+  /* Neon Teal */
+  --color-secondary: #2d2d2d;
+  --color-success: #00ff00;
+  --color-warning: #ffa500;
+  --color-danger: #ff0000;
+  --color-sidebar: #000000;
+  /* Sidebar darker in dark mode */
+
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.5);
+  /* Stronger shadow for dark mode */
+  --shadow-soft-lg: 0 15px 35px rgba(0, 0, 0, 0.7);
+}
+
+body {
+  @apply bg-industrial-bg text-industrial-text font-sans antialiased transition-colors duration-300;
+}
+
+.glass-card {
+  @apply bg-industrial-card px-6 py-8 rounded-3xl shadow-soft border-none transition-all duration-300 hover:shadow-soft-lg;
+}
